@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+numpy
+jinja2
+matplotlib
+streamlit-autorefresh
